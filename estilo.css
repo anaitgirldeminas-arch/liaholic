@@ -1,0 +1,44 @@
+:root{--perg:#EADFC4;--perg2:#E0D2B0;--tinta:#231C16;--vinho:#5A1626;--musgo:#2F3E2E;--ouro:#B08D3C;--r:6px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--perg);color:var(--tinta);font:400 1.15rem/1.7 "EB Garamond",Georgia,serif;
+background-image:radial-gradient(circle at 20% 10%,rgba(176,141,60,.10),transparent 40%),radial-gradient(circle at 85% 80%,rgba(90,22,38,.06),transparent 45%)}
+h1,h2,h3{font-family:"IM Fell English",Georgia,serif;font-weight:400;line-height:1.15}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--vinho);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:var(--vinho);color:var(--perg);border-bottom:3px double var(--ouro)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.marca{font:1.3rem "IM Fell English",serif;text-decoration:none}
+header nav a{margin-left:20px;text-decoration:none;color:#e9d9b5}
+.hero{background:var(--vinho);color:var(--perg);text-align:center;padding:56px 0 64px}
+.hero h1{font-size:clamp(2.4rem,7vw,4.2rem);margin:14px 0 6px}
+.hero p{letter-spacing:.3em;text-transform:uppercase;font-size:.9rem;color:#e0c98e}
+.lua{width:min(320px,80%);height:auto;margin:0 auto;display:block}
+.btn{display:inline-block;margin-top:28px;border:1px solid var(--ouro);color:#f0dca8;padding:10px 24px;text-decoration:none;border-radius:var(--r);font-size:1.05rem}
+.btn:hover{background:var(--ouro);color:var(--vinho)}
+.indice{padding:48px 0 12px}
+.indice h2,.cap h2{font-size:clamp(1.9rem,4.5vw,2.6rem);color:var(--vinho);margin-bottom:18px}
+.cap h2::first-letter{font-size:1.9em;color:var(--ouro)}
+.ind{list-style:none;padding:0;columns:2 260px;column-gap:36px}
+.ind li{padding:7px 0;border-bottom:1px dotted var(--ouro);break-inside:avoid}
+.ind a{text-decoration:none;display:flex;gap:12px}
+.ind a:hover{color:var(--vinho)}
+.rom{color:var(--ouro);min-width:2.6em;font-family:"IM Fell English",serif}
+.cap{padding:44px 0}
+.cap.alt{background:var(--perg2);border-top:1px solid var(--ouro);border-bottom:1px solid var(--ouro)}
+.cap.verde{background:var(--musgo);color:var(--perg)}.cap.verde h2{color:#e8cf8e}
+.lin{display:flex;align-items:baseline;gap:8px;padding:6px 0;text-decoration:none}
+.lin::after{content:"";order:2;flex:1;border-bottom:2px dotted rgba(176,141,60,.8);transform:translateY(-4px)}
+.lin .p{order:3;color:var(--vinho);font-weight:600;white-space:nowrap}
+.verde .lin .p{color:#e8cf8e}
+.lin:hover .n{text-decoration:underline}
+.orn{display:block;margin:6px auto 0;opacity:.8}
+details{border-bottom:1px solid var(--ouro);padding:14px 0}
+summary{cursor:pointer;font:1.25rem "IM Fell English",serif;color:var(--vinho)}
+details p{margin-top:8px}
+mark{background:rgba(90,22,38,.15);padding:0 3px;border-radius:3px}
+.aviso{border:1px solid var(--vinho);background:rgba(90,22,38,.08);padding:12px 16px;border-radius:var(--r);margin-bottom:22px}
+footer{background:var(--vinho);color:#e0c98e;text-align:center;padding:34px 0;font-size:1rem}
+footer a{margin:0 10px}
+@media(max-width:640px){header nav a{margin-left:12px}}
